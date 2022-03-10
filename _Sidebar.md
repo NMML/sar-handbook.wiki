@@ -1,11 +1,8 @@
-Home
-- [[Home]]
-
-Getting Started
+### Getting Started
 - [[Getting Started]]
 
-Tools & GH Actions 
+### Tools & GH Actions 
 - [[Word to Rmarkdown Conversion]]
 
-Project Management
+### Project Management
 - [[Project Management]]
